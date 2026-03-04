@@ -1,0 +1,5 @@
+{
+  "backendUrl": "http://127.0.0.1:5000",
+  "localMode": true,
+  "comment": "Use backend root URL only (no /api). localMode=true disables login/admin/waiter/QR flows for single-restaurant desktop mode."
+}
